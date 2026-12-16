@@ -4,12 +4,12 @@
         "ads_data": "{}",
         "download_url": "https:\/\/example.com\/download.apk",
         "web_url": "https:\/\/example.com",
-        "app_version": "5",
+        "app_version": "0",
         "message": "New update available!",
         "message_url": "https:\/\/example.com\/update",
         "share_message": "Share Message",
         "bottom_visible": "no",
-        "msg_visible": "yes",
+        "msg_visible": "no",
         "score_visible": "no",
         "default_link": ""
     }
